@@ -1,0 +1,5 @@
+allowBuilds:
+  esbuild: set this to true or false
+  keccak: true
+  secp256k1: true
+  sharp: set this to true or false
